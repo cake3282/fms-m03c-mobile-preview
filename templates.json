@@ -1,0 +1,568 @@
+{
+  "stage": "PREVIEW",
+  "date": "2026-12-19",
+  "version": "0.2",
+  "all_templates_status": "DRAFT; 不可正式提交",
+  "result_options": [
+    "PASS",
+    "NG",
+    "NA"
+  ],
+  "decision": "逐項未預選；NG 必填說明；消防類 NA 僅限 allow_na=true 且符合條件並填理由；飲水機僅 PASS／NG，不提供 NA；任一 NG 則總結果 NG，其餘有效必填均 PASS 才 PASS；消防類全 NA 則總結果 NA。",
+  "photo": "異常建議安全情況拍照；本版 photo_on_ng=false（待核定），不可為拍照延誤緊急通報。",
+  "schedule": "壓力桶每 24 個曆月更換；其餘頻率、負責人、嚴重度及期限待核定；不以本日常巡檢替代法定檢修、申報、專業檢驗或緊急通報。",
+  "asset_mapping": "FE / WD 沿用 M01 類別及 FMS_ID；室內與室外消防栓須等 M01 建檔、確認 QR 唯一、設備類別及配置屬性後才可發布。不可用室內表單判斷所有室外消防栓。",
+  "sources": [
+    "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120054",
+    "https://www.nfa.gov.tw/cht/index.php?article_id=8334&code=list&flag=detail&ids=23",
+    "https://www.nfa.gov.tw/cht/index.php?article_id=17713&code=list&flag=detail&ids=23",
+    "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=O0040010",
+    "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/1913"
+  ],
+  "Inspection_Template": [
+    {
+      "template_id": "FE-v1",
+      "equipment_type": "滅火器",
+      "title": "手提式滅火器目視巡檢",
+      "version": 1,
+      "status": "DRAFT",
+      "effective_from": null
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "equipment_type": "室內消防栓",
+      "title": "室內消防栓目視巡檢",
+      "version": 1,
+      "status": "DRAFT",
+      "effective_from": null
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "equipment_type": "室外消防栓",
+      "title": "室外消防栓目視巡檢",
+      "version": 1,
+      "status": "DRAFT",
+      "effective_from": null
+    },
+    {
+      "template_id": "WD-v2",
+      "equipment_type": "飲水機",
+      "title": "飲水機巡檢及維護確認",
+      "version": 2,
+      "status": "DRAFT",
+      "effective_from": null
+    }
+  ],
+  "Inspection_Item": [
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-01",
+      "label": "擺放位置與標示",
+      "sort_order": 1,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "明顯、容易取用，標示清楚；周圍 1 公尺內無阻礙（廠內擬定標準，待核定）。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-02",
+      "label": "外觀與瓶身",
+      "sort_order": 2,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "無明顯鏽蝕、凹陷、變形、破損或漏藥跡象；底座／掛鉤穩固。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-03",
+      "label": "壓力表狀態",
+      "sort_order": 3,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": true,
+      "unit": "",
+      "criteria": "有壓力表者依原廠正常範圍（通常綠區）判讀；超出正常範圍、損壞、無法辨識均 NG。不操作或拆卸。無表型依適用規格以合格重量／性能紀錄另行核對。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-04",
+      "label": "安全插梢與封條",
+      "sort_order": 4,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "插梢與封條外觀完整、未遺失或鬆脫；不拔除或破壞封條。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-05",
+      "label": "噴嘴與皮管",
+      "sort_order": 5,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "目視噴嘴無阻塞、裂損；原廠配置的軟管無龜裂、破損、明顯老化，接合完整。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-06",
+      "label": "藥劑效期與檢修環",
+      "sort_order": 6,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "標籤及合格／檢修標示可辨；確認下次性能檢查或適用期限未逾期；需要檢修環者核對其標示年份、顏色與最近有效性能檢查紀錄一致。法定申報另核對正式受理文件，不以環色單獨判定。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-01",
+      "label": "箱體外觀與阻礙物",
+      "sort_order": 1,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "箱體無嚴重鏽蝕、破損；箱門可依正常開啟方式全開，前方及周圍無阻礙。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-02",
+      "label": "標示燈與指示牌",
+      "sort_order": 2,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": true,
+      "unit": "",
+      "criteria": "依核准設計應設之標示燈常態亮起且無異常閃爍；箱面標示清楚。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-03",
+      "label": "水帶",
+      "sort_order": 3,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "配置水帶收納整齊；可見部分無破損、發霉、脆化或積水。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-04",
+      "label": "瞄子與接頭",
+      "sort_order": 4,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "依核准配置完整、無變形或可見損傷；可見接合處無滲漏，不拆接或放水測試。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-05",
+      "label": "制水閥",
+      "sort_order": 5,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "手輪、閥體完整且無可見滲漏；確認箱內出水閥處正常待命位置（通常關閉；不操作）。不得將總管、隔離閥誤判或任意關閉。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-06",
+      "label": "發信機、指示燈及警鈴外觀",
+      "sort_order": 6,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": true,
+      "unit": "",
+      "criteria": "依設計確認配件完整、可見指示狀態與中控核定常態一致；不按壓發信機或啟泵、試警鈴。性能測試須另依核准 SOP 由授權人員進行。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-01",
+      "label": "栓體／箱體及取用通道",
+      "sort_order": 1,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "室外栓體或箱體外觀無明顯損傷、鏽蝕，箱門（若有）可正常開啟；通道無堆物或車輛阻擋。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-02",
+      "label": "標示及識別",
+      "sort_order": 2,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "設備識別、指示牌清楚；如核准設計配置標示燈，確認可見常態無異常。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-03",
+      "label": "水帶",
+      "sort_order": 3,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": true,
+      "unit": "",
+      "criteria": "如核准配置有水帶，收納完整，目視無破損、發霉或積水。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-04",
+      "label": "瞄子、接頭及出水口",
+      "sort_order": 4,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "依實際核准配置，瞄子／接頭／出水口及護蓋完整，無明顯變形、缺件或可見滲漏；不拆卸。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-05",
+      "label": "栓閥與滲漏",
+      "sort_order": 5,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "依核准設計核對出水栓閥待命狀態、手輪或操作部外觀及可見滲漏；不轉動閥門，亦不調整供水隔離閥。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-01",
+      "label": "機台外觀與設備標示",
+      "sort_order": 1,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "設備編號及標示清楚，機台外觀完整；無明顯破損或髒污。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-02",
+      "label": "出水口與接水盤清潔",
+      "sort_order": 2,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "目視出水口與接水盤無明顯污物、鏽蝕或積水；不以目視代替水質檢驗。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-03",
+      "label": "漏水及管路外觀",
+      "sort_order": 3,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "外露管路、接頭完整，無可見漏水、積水或其他異常；核對廠內規定的管路維護紀錄。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-04",
+      "label": "出水功能及控制面板",
+      "sort_order": 4,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "依原廠操作及廠內程序核對出水和面板狀態；不拆機或接觸電氣內部，不以飲用測試。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-05",
+      "label": "濾心更換及維護紀錄",
+      "sort_order": 5,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "濾心及適用耗材更換、維護紀錄完整；依廠內核准週期及原廠規格判定，不另設固定期限。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-06",
+      "label": "水質檢驗報告及效期",
+      "sort_order": 6,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "最近正式水質檢驗報告可核對、合格且未逾適用期限；不以外觀或主觀感受判定水質。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-07",
+      "label": "壓力桶更換及有效期限",
+      "sort_order": 7,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "廠內指定每 2 年更換一次；取得最近有效更換日期，下一次應更換日＝該日期加 24 個月。巡檢日早於應更換日且紀錄可核對為正常；到期未換、逾期、日期缺失或矛盾為異常。完成更換後以新紀錄重新起算；若設備確認無壓力桶，先由管理員核定適用表單，不提供 NA 或假填正常。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-08",
+      "label": "機台與內部清洗紀錄",
+      "sort_order": 8,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "清洗作業依廠內核准週期與 SOP 完成，維護日期及紀錄可核對；有別於 WD-02 的現場外觀清潔。",
+      "photo_on_ng": false
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-09",
+      "label": "消毒紀錄",
+      "sort_order": 9,
+      "input_type": "CHECK",
+      "required": true,
+      "allow_na": false,
+      "unit": "",
+      "criteria": "消毒作業依廠內核准週期與 SOP 完成，日期與紀錄可核對，不自行設定消毒方法或藥劑。",
+      "photo_on_ng": false
+    }
+  ],
+  "preview_item_policy": [
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-01",
+      "na_policy": "無",
+      "exception_guidance": "立即通報遮擋或無法取用",
+      "source": "使用者提供六項；依官方資料校訂"
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-02",
+      "na_policy": "無",
+      "exception_guidance": "瓶體損傷或疑似漏藥立即通報",
+      "source": "使用者提供六項；依官方資料校訂"
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-03",
+      "na_policy": "確認為依原廠規格無壓力表的型式（如 CO₂），填理由；有表但損壞或讀不到不得 NA。",
+      "exception_guidance": "壓力異常立即通報",
+      "source": "使用者提供六項；依官方資料校訂"
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-04",
+      "na_policy": "無",
+      "exception_guidance": "插梢或封條缺失通報",
+      "source": "使用者提供六項；依官方資料校訂"
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-05",
+      "na_policy": "無；原廠無軟管者依實際配置只檢查噴嘴／噴射部件",
+      "exception_guidance": "堵塞、裂損或缺件通報",
+      "source": "使用者提供六項；依官方資料校訂"
+    },
+    {
+      "template_id": "FE-v1",
+      "item_code": "FE-06",
+      "na_policy": "無；新品或原規格未要求環者以有效標示／佐證判定，不硬判缺環",
+      "exception_guidance": "逾期、標示缺失或無法核實須通報",
+      "source": "使用者提供六項；依官方資料校訂"
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-01",
+      "na_policy": "無",
+      "exception_guidance": "取用受阻立即通報",
+      "source": "使用者提供六項；區分目視與專業測試"
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-02",
+      "na_policy": "經核准設計確認不適用；缺損或不亮不得 NA。",
+      "exception_guidance": "標示燈異常通報",
+      "source": "使用者提供六項；區分目視與專業測試"
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-03",
+      "na_policy": "無",
+      "exception_guidance": "缺件或損壞立即通報",
+      "source": "使用者提供六項；區分目視與專業測試"
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-04",
+      "na_policy": "無",
+      "exception_guidance": "缺件、損傷或滲漏通報",
+      "source": "使用者提供六項；區分目視與專業測試"
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-05",
+      "na_policy": "無",
+      "exception_guidance": "狀態不符、滲漏立即通報",
+      "source": "使用者提供六項；區分目視與專業測試"
+    },
+    {
+      "template_id": "FH-IN-v1",
+      "item_code": "HI-06",
+      "na_policy": "按設備設計確認未配置該功能；存在設備但異常不得 NA。",
+      "exception_guidance": "外觀或指示異常立即通報",
+      "source": "使用者提供六項；區分目視與專業測試"
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-01",
+      "na_policy": "無",
+      "exception_guidance": "取用受阻或栓體損壞立即通報",
+      "source": "由使用者消防栓共用項目拆分；待確認實際室外型式"
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-02",
+      "na_policy": "無；未配置燈具者僅查標示",
+      "exception_guidance": "識別不清通報",
+      "source": "由使用者消防栓共用項目拆分；待確認實際室外型式"
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-03",
+      "na_policy": "經核准配置確認無水帶；應有而缺件不得 NA。",
+      "exception_guidance": "缺件或損壞立即通報",
+      "source": "由使用者消防栓共用項目拆分；待確認實際室外型式"
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-04",
+      "na_policy": "無；依配備檢查適用部件",
+      "exception_guidance": "缺件、損傷或漏水通報",
+      "source": "由使用者消防栓共用項目拆分；待確認實際室外型式"
+    },
+    {
+      "template_id": "FH-OUT-v1",
+      "item_code": "HO-05",
+      "na_policy": "無",
+      "exception_guidance": "狀態不符或滲漏立即通報",
+      "source": "由使用者消防栓共用項目拆分；待確認實際室外型式"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-01",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "外觀或標示異常通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-02",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "清潔異常或污染疑慮依廠內 SOP 通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-03",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "滲漏、管路損壞或維護紀錄缺失通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-04",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "疑似電氣危害不操作，立即通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-05",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "逾期、紀錄缺失或更換未完成通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-06",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "不合格或疑似污染依廠內程序停止供用並通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-07",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "到期、逾期或日期不明通報；更換由授權維護人員依核准程序執行",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-08",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "未完成、逾期或紀錄缺失通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    },
+    {
+      "template_id": "WD-v2",
+      "item_code": "WD-09",
+      "na_policy": "不提供 NA；僅 PASS/NG",
+      "exception_guidance": "未完成、逾期或紀錄缺失通報",
+      "source": "2026-12-19 使用者確認：原七項保留，新增清洗、消毒，合併更換與管路；壓力桶每 2 年更換"
+    }
+  ],
+  "water_dispenser_rules": {
+    "template_id": "WD-v2",
+    "result_options": [
+      "PASS",
+      "NG"
+    ],
+    "replacement_cycle_months": 24,
+    "last_replacement_source": "M01.WaterDispenser.壓力桶更換日",
+    "due_date_source": "M01.WaterDispenser.壓力桶到期日",
+    "due_date_rule": "last valid replacement date + 24 calendar months; clamp day to end of month",
+    "result_rule": "PASS only if valid last replacement exists, inspection date < due date, source dates consistent and no observed issue; otherwise NG. On actual verified replacement, recalculate using new date. If confirmed no tank, administrator must select appropriate template before inspection.",
+    "notification_lead_days_proposal": 30,
+    "notification_status": "M06 pending; not enabled"
+  }
+}

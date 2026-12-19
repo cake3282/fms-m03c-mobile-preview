@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light"><meta name="referrer" content="no-referrer"><title>FMS M03-C | 手機巡檢</title><link rel="stylesheet" href="style.css"><script defer src="core.js"></script><script defer src="app.js"></script></head>
+<body>
+<header class="top"><div class="brand"><span class="mark">F</span><div><strong>FMS</strong><small>廠務設備智慧管理</small></div></div><span class="preview">測試環境</span></header>
+<main>
+  <div class="intro"><div><p class="eyebrow">M03-C</p><h1>設備巡檢</h1><p>掃描設備 QR Code，完成逐項檢查。</p></div><div class="date" id="today"></div></div>
+  <aside class="notice">僅使用虛構設備，照片與紀錄不會上傳。所有表單仍為預覽版本。</aside>
+  <section class="card" id="scanSection"><div class="heading"><h2>識別設備</h2><span class="step">1 / 3</span></div>
+    <div class="scan-box" id="scanBox"><video id="camera" playsinline muted hidden></video><div class="reticle" id="reticle" hidden></div><div id="scanPlaceholder"><span class="scan-icon" aria-hidden="true">▣</span><p>對準設備 QR Code</p></div></div>
+    <div class="actions"><button type="button" class="primary" id="scanBtn">開啟 QR 掃描</button><label class="button secondary" for="qrFile">讀取 QR 照片</label><input id="qrFile" type="file" accept="image/*" hidden></div>
+    <div class="fieldrow"><label for="qrText">設備 QR／編號</label><div class="inputrow"><input id="qrText" type="text" placeholder="輸入 DEMO-FE-01" autocomplete="off" autocapitalize="characters"><button id="findBtn" class="secondary" type="button">查找</button></div></div>
+    <p id="scanStatus" class="message" role="status"></p>
+    <details><summary>選擇測試設備</summary><div id="demoList" class="demo-list"></div></details>
+  </section>
+  <section class="card" id="assetSection" hidden><div class="heading"><h2>設備資訊</h2><span class="state-tag">虛構設備</span></div><div id="assetInfo"></div><button id="changeAsset" class="textbutton" type="button">更換設備</button></section>
+  <section class="card" id="formSection" hidden><div class="heading"><h2 id="formTitle">巡檢表</h2><span class="step">2 / 3</span></div><div class="progressline"><span id="progressText" aria-live="polite">0 / 0 項完成</span><span id="ngCount"></span></div><div class="track"><div id="progressBar"></div></div><p class="form-hint">每個項目都須選擇結果。異常必填說明；僅在允許時可選不適用。</p><div id="items"></div><label class="note-label" for="generalNote">巡檢總備註（選填）</label><textarea id="generalNote" rows="2" maxlength="500" placeholder="其他觀察事項"></textarea><label class="note-label" for="generalPhoto">整體照片（選填）</label><input type="file" id="generalPhoto" accept="image/*" capture="environment"><div id="generalThumb" class="thumb"></div><p class="message" id="formStatus" role="alert"></p></section>
+  <section class="card" id="reviewSection" hidden><div class="heading"><h2>送出預覽</h2><span class="step">3 / 3</span></div><div id="reviewBody"></div><div class="actions"><button id="backBtn" class="secondary" type="button">返回修改</button><button id="commitBtn" class="primary" type="button">確認測試送出</button></div><p class="message" id="reviewStatus" role="status"></p></section>
+  <section class="card" id="historySection"><div class="heading"><h2>本次測試紀錄</h2><span id="recordCount" class="step">0 筆</span></div><div id="recordList"><p class="muted">尚未送出測試紀錄。</p></div><p class="muted">紀錄只保留在本頁記憶體，重新整理即清除。</p><button id="exportBtn" class="secondary" type="button" disabled>下載測試紀錄 JSON</button></section>
+</main>
+<div class="bottom" id="footer" hidden><div><span id="footerResult">待填報</span><small id="footerHint">未送出</small></div><button id="previewBtn" type="button" class="primary">檢查並預覽送出</button></div>
+</body></html>
